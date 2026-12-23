@@ -4,7 +4,10 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   FaCss3, FaReact, FaLaravel, FaJs, FaHtml5, FaGitAlt,
 } from "react-icons/fa";
-import { SiTailwindcss, SiMysql, SiDotnet, SiOdoo, SiSupabase, SiNextdotjs, SiDocker, SiPhp } from "react-icons/si";
+import {
+  SiTailwindcss, SiMysql, SiDotnet, SiOdoo, SiSupabase, SiNextdotjs, SiDocker, SiPhp,
+  SiPython, SiR, SiNumpy, SiPandas, SiScikitlearn, SiJupyter,
+} from "react-icons/si";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { motion } from "framer-motion";
@@ -22,6 +25,7 @@ const expCompanies = [
 ];
 
 const educationInstitutions = [
+  "FST Marrakech",
   "Certiport (Pearson VUE) - code w948m-H9sk",
   "Certiport (Pearson VUE) - code MQ4y-s4NX",
   "FST Beni Mellal",
@@ -45,6 +49,12 @@ const skillList = [
   { icon: <SiOdoo />, name: "Odoo", color: "#714B67" },
   { icon: <SiSupabase />, name: "Supabase", color: "#3ECF8E" },
   { icon: <FaGitAlt />, name: "Git", color: "#F05032" },
+  { icon: <SiPython />, name: "Python", color: "#3776AB" },
+  { icon: <SiR />, name: "R", color: "#276DC3" },
+  { icon: <SiNumpy />, name: "NumPy", color: "#4DABCF" },
+  { icon: <SiPandas />, name: "Pandas", color: "#150458" },
+  { icon: <SiScikitlearn />, name: "scikit-learn", color: "#F7931E" },
+  { icon: <SiJupyter />, name: "Jupyter", color: "#F37626" },
 ];
 
 const Resume = () => {

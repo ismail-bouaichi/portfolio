@@ -52,7 +52,7 @@ export const fr = {
     about: {
       title: "À propos de moi",
       description:
-        "Développeur Full Stack spécialisé dans les applications de gestion : ERP, stock, facturation et comptabilité. J'ai conçu et je fais tourner GT Management, un ERP SaaS multi-entreprises en Laravel et Next.js. Je développe aussi sur Odoo en entreprise. Basé à Marrakech, sur le même fuseau horaire que la France, disponible en freelance.",
+        "Développeur Full Stack spécialisé dans les applications de gestion : ERP, stock, facturation et comptabilité. J'ai conçu et je fais tourner GT Management, un ERP SaaS multi-entreprises en Laravel et Next.js. Je développe aussi sur Odoo en entreprise. Je prépare actuellement un Master en Intelligence Artificielle & Données à la FST Marrakech : Python avancé (POO, décorateurs, exceptions, NumPy, Pandas), analyse de données avec R (ggplot2, dplyr) et machine learning (KNN, régression linéaire, descente de gradient). Basé à Marrakech, sur le même fuseau horaire que la France, disponible en freelance.",
       nameLabel: "Nom",
       nationalityLabel: "Nationalité",
       nationalityValue: "Marocain",
@@ -76,6 +76,7 @@ export const fr = {
       title: "Ma formation",
       description: "Mon parcours académique",
       items: [
+        { degree: "Master IAIDDWM - Intelligence Artificielle & Données", duration: "2026 - Présent" },
         { degree: "IT Specialist - Java (certification)", duration: "Juillet 2026" },
         { degree: "IT Specialist - Software Development (certification)", duration: "Juin 2026" },
         { degree: "Licence Professionnelle Développement Web et Applications Mobiles", duration: "2025 - 2026" },
