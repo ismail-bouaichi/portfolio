@@ -3,6 +3,14 @@
   @tailwind utilities;
 
   @layer base{
+    html{
+      scrollbar-gutter: stable;
+    }
+    /* The gutter already reserves this space while a menu locks scrolling */
+    html body[data-scroll-locked]{
+      margin-right: 0 !important;
+      padding-right: 0 !important;
+    }
     body{
       @apply font-primary bg-primary text-accent leading-loose;
     }

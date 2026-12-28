@@ -12,7 +12,7 @@ const Photo = () => {
     initial={{opacity:0}}
     animate={{
         opacity:1,
-        transition:{delay:2,duration:0.5,ease:"easeIn"},
+        transition:{delay:0.3,duration:0.3,ease:"easeIn"},
     }}
 
     >
@@ -22,7 +22,7 @@ const Photo = () => {
         initial={{opacity:0}}
         animate={{
             opacity:1,
-            transition:{delay:1.4,duration:0.5,ease:"easeInOut"},
+            transition:{delay:0.3,duration:0.3,ease:"easeInOut"},
         }}
         className="w-[300px] h-[300px] xl:w-[500px] xl:h-[500px]  absolute  ">
             <Image src="/assets/the_best_one.png" priority alt="Ismail Bouaichi, full stack developer" quality={50} fill sizes="(min-width: 1200px) 500px, 300px" 
