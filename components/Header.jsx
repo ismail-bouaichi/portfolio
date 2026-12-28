@@ -12,15 +12,15 @@ const Header = () => {
     <div className="container mx-auto flex justify-between items-center ">
         {/*Logo*/}
         <Link href="/">
-            <h1 className="text-4xL font-semibold">
+            <span className="block text-4xL font-semibold">
             <Image
                             src="/assets/Logo.png"
-                            alt="Logo"
+                            alt="Ismail Bouaichi, home"
                             width={100}
                             height={100}
                             className="mx-auto"
                         />
-            </h1>
+            </span>
         </Link>
         {/*desktop nav */}
         <div className="hidden xl:flex items-center gap-8 ">

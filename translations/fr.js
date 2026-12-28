@@ -17,6 +17,11 @@ export const fr = {
       "Je conçois des applications de gestion en Laravel et Next.js : ERP, stock, facturation. Créateur de GT Management, un ERP SaaS en production. Disponible en freelance, 100 % à distance.",
     downloadCV: "Télécharger CV",
   },
+  headings: {
+    services: "Services de développement web, SaaS et mobile",
+    work: "Projets d'Ismail Bouaichi",
+    resume: "CV d'Ismail Bouaichi, développeur Full Stack",
+  },
   stats: {
     experience: "Années d'expérience",
     projects: "Projets réalisés",

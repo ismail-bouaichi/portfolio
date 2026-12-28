@@ -44,7 +44,7 @@ const Contact = () => {
               action="https://getform.io/f/c158a179-030a-4264-8097-aa9837417199"
               className="flex flex-col gap-6 bg-transparent rounded-xl p-10 border border-accent"
             >
-              <h3 className="text-4xl text-accent">{t("contact.title")}</h3>
+              <h1 className="text-4xl text-accent">{t("contact.title")}</h1>
               <p className="text-accent">{t("contact.subtitle")}</p>
               <div className="grid grid-cols 1 md:grid-cols-2 gap-6">
                 <Input type="text" name="first_name" placeholder={t("contact.firstName")} />
@@ -92,7 +92,7 @@ const Contact = () => {
                   </div>
                   <div className="flex-1">
                     <p>{t(item.titleKey)}</p>
-                    <h3>{item.description}</h3>
+                    <p>{item.description}</p>
                   </div>
                 </li>
               ))}

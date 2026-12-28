@@ -25,7 +25,7 @@ const Photo = () => {
             transition:{delay:1.4,duration:0.5,ease:"easeInOut"},
         }}
         className="w-[300px] h-[300px] xl:w-[500px] xl:h-[500px]  absolute  ">
-            <Image src="/assets/the_best_one.png" priority alt="" quality={50} fill 
+            <Image src="/assets/the_best_one.png" priority alt="Ismail Bouaichi, full stack developer" quality={50} fill sizes="(min-width: 1200px) 500px, 300px" 
             className="object-contain"/>
         </motion.div>
 
