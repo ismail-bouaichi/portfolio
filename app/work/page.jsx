@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { FaCarSide } from "react-icons/fa";
 import { BsArrowUpRight, BsGithub } from "react-icons/bs";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import Link from "next/link";
@@ -26,7 +27,7 @@ const projectsBase = [
     category: "fullstack",
     tittle: "Bricollano",
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Next.js" }, { name: "Stripe" }, { name: "Cryptocurrency" }],
-    image: "/assets/work/thumb1.png",
+    image: "/assets/work/bricollano.png",
     live: "",
     github: "https://github.com/ismail-bouaichi/theApp",
   },
@@ -44,7 +45,7 @@ const projectsBase = [
     category: "fullstack",
     tittle: "Car Rental",
     stack: [{ name: "Html5" }, { name: "Css3" }, { name: "Javascript" }, { name: "Laravel" }, { name: "Bootstrap" }],
-    image: "/assets/work/thumb1.png",
+    image: "", // TODO: add a real screenshot
     live: "",
     github: "https://github.com/ismail-bouaichi/location_voitures",
   },
@@ -84,13 +85,13 @@ const Work = () => {
   return (
     <motion.section
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1, transition: { delay: 2.4, duration: 0.4, ease: "easeIn" } }}
+      animate={{ opacity: 1, transition: { delay: 0.4, duration: 0.3, ease: "easeIn" } }}
       className="min-h-[80vh] flex flex-col justify-center py-12 xl:px-0"
     >
       <div className="container mx-auto">
         <h1 className="sr-only">{t("headings.work")}</h1>
         <div className="flex flex-col xl:flex-row xl:gap-[30px]">
-          <div className="w-full xl:w-[50%] xl:h-[460px] flex flex-col xl:justify-between order-2 xl:order-none">
+          <div className="w-full xl:w-[50%] xl:min-h-[460px] flex flex-col xl:justify-between order-2 xl:order-none">
             <div className="flex flex-col gap-[30px]">
               <div className="text-8xl leading-none font-extrabold text-transparent text-outline">
                 {project.num}
@@ -153,19 +154,26 @@ const Work = () => {
             <Swiper
               spaceBetween={30}
               slidesPerView={1}
-              className="xl:h-[520px] mb-12"
+              className="xl:h-[520px] mb-12 select-none"
+              rewind
               onSlideChange={handleSlideChange}
             >
               {projectsBase.map((p, index) => (
                 <SwiperSlide key={index} className="w-full">
-                  <div className="h-[460px] relative group flex justify-center items-center bg-pink-50/20">
-                    <div className="absolute top-0 bottom-0 w-full h-full bg-black/10 z-10"></div>
+                  <div className="h-[300px] md:h-[460px] relative group flex justify-center items-center bg-[#f1f1f3] overflow-hidden">
                     <div className="relative w-full h-full">
-                      <Image src={p.image} fill
+                      {p.image ? (
+                      <Image src={p.image} draggable={false} fill
                         sizes="(min-width: 1200px) 570px, 100vw"
                         alt={`${p.tittle}: ${p.stack.map((s) => s.name).join(", ")}`}
-                        className="object-cover"
+                        className="object-contain"
                       />
+                      ) : (
+                        <div className="w-full h-full flex flex-col justify-center items-center gap-4 bg-[#232329] text-white">
+                          <FaCarSide className="text-8xl" aria-hidden="true" />
+                          <span className="text-2xl font-bold">{p.tittle}</span>
+                        </div>
+                      )}
                     </div>
                     {index !== projectIndex && (
                       <div className="sr-only">

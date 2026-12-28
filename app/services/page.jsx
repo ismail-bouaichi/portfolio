@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Link from "next/link";
 import { BsArrowDownRight } from "react-icons/bs";
 import { useLanguage } from "@/context/LanguageContext";
@@ -32,10 +32,10 @@ const Services = () => {
             return (
               <motion.div
                 initial={{ opacity: 0 }}
-                animate={{ opacity: 1, transition: { delay: 1.4, duration: 0.4, ease: "easeIn" } }}
+                animate={{ opacity: 1, transition: { delay: 0.4, duration: 0.3, ease: "easeIn" } }}
                 key={index}
                 onClick={() => setActiveService(isActive ? null : index)}
-                className={`relative flex flex-col cursor-pointer overflow-hidden transition-all duration-500 p-10 rounded-[32px] border min-h-[280px]
+                className={`relative flex flex-col cursor-pointer overflow-hidden transition-colors duration-200 p-8 xl:p-10 rounded-[32px] border min-h-[280px] md:min-h-[380px]
                   ${isActive
                     ? "bg-accent shadow-2xl border-transparent justify-start"
                     : "bg-white hover:bg-gray-50 border-black/10 hover:shadow-xl hover:border-transparent justify-center items-center"
@@ -52,7 +52,7 @@ const Services = () => {
                 )}
 
                 <div
-                  className={`font-extrabold leading-none transition-all duration-500 z-10 ${
+                  className={`font-extrabold leading-none z-10 ${
                     isActive ? "text-white text-5xl mb-6" : "text-transparent text-8xl"
                   }`}
                   style={{ WebkitTextStroke: isActive ? "none" : "1px #000000" }}
@@ -68,17 +68,15 @@ const Services = () => {
                   </div>
                 )}
 
-                <AnimatePresence>
                   {isActive && (
                     <motion.div
-                      initial={{ opacity: 0, y: 20 }}
+                      initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -20 }}
-                      transition={{ duration: 0.4 }}
+                      transition={{ duration: 0.25 }}
                       className="w-full flex flex-col gap-6 z-10"
                     >
                       <div className="flex justify-between items-start gap-4">
-                        <h2 className="text-[32px] xl:text-[42px] font-bold leading-tight text-white">
+                        <h2 className="text-[32px] xl:text-[36px] font-bold leading-tight text-white">
                           {service.title}
                         </h2>
                         <Link
@@ -95,7 +93,6 @@ const Services = () => {
                       <div className="w-full h-[1px] bg-white/20"></div>
                     </motion.div>
                   )}
-                </AnimatePresence>
               </motion.div>
             );
           })}

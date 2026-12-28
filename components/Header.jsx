@@ -1,3 +1,4 @@
+"use client";
 
 import Link from "next/link"
 import { Button } from "./ui/button"
@@ -5,8 +6,10 @@ import { Nav } from "./Nav";
 import MobileNav from "./MobileNav";
 import Image from "next/image";
 import LangToggle from "./LangToggle";
+import { useLanguage } from "@/context/LanguageContext";
 
 const Header = () => {
+  const { t } = useLanguage();
   return(
   <header className="py-4 xl:py-6 text-black">
     <div className="container mx-auto flex justify-between items-center ">
@@ -28,7 +31,7 @@ const Header = () => {
             <LangToggle />
             <Link href="/contact">
                 <Button className="hover:bg-[#E6D2C0] hover:text-accent">
-                    Hire Me
+                    {t("nav.hireMe")}
                 </Button>
             </Link>
         </div>

@@ -38,7 +38,7 @@ const Home = () => {
               <span className="text-accent">Ismail Bouaichi</span>
             </h1>
 
-            <p className="max-w-[500px] mb-9 text-black/80">
+            <p className="max-w-[500px] mt-6 mb-9 text-black/80">
               {t("home.description")}
             </p>
             <div className="flex flex-col xl:flex-row items-center gap-8">

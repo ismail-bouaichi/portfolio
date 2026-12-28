@@ -19,7 +19,7 @@ const StairTransition = () => {
                 </div>
 
                 <motion.div className="h-screen w-screen fixed bg-primary top-0 pointer-events-none" initial={{opacity:1}} animate={{opacity:0,transition:{
-                    delay:1,duration:0.4,ease:"easeInOut"
+                    delay:0,duration:0.25,ease:"easeInOut"
                 }}}/>
             </div>
         </AnimatePresence>

@@ -10,12 +10,12 @@ const stairAnimation = {
     // Center indices are 3 and 4 for 8 steps
     // We want center to animate first (open)
     const center = 3.5;
-    const delay = Math.abs(index - center) * 0.1;
+    const delay = Math.abs(index - center) * 0.04;
     
     return {
       scaleX: 0,
       transition: {
-        duration: 0.4,
+        duration: 0.25,
         ease: "easeInOut",
         delay: delay,
       },
@@ -25,12 +25,12 @@ const stairAnimation = {
     // We want outside to animate first (close)
     const center = 3.5;
     // Max distance is 3.5. Reverse it.
-    const delay = (3.5 - Math.abs(index - center)) * 0.1;
+    const delay = (3.5 - Math.abs(index - center)) * 0.04;
     
     return {
       scaleX: 1,
       transition: {
-        duration: 0.4,
+        duration: 0.25,
         ease: "easeInOut",
         delay: delay,
       },
