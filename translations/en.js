@@ -17,6 +17,11 @@ export const en = {
       "I build business applications with Laravel and Next.js: ERP, inventory, invoicing. Creator of GT Management, a SaaS ERP in production. Available for freelance work, fully remote.",
     downloadCV: "Download CV",
   },
+  headings: {
+    services: "Web, SaaS and mobile development services",
+    work: "Projects by Ismail Bouaichi",
+    resume: "Resume of Ismail Bouaichi, Full Stack Developer",
+  },
   stats: {
     experience: "Years of experience",
     projects: "Projects completed",

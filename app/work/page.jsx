@@ -28,7 +28,7 @@ const projectsBase = [
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Next.js" }, { name: "Stripe" }, { name: "Cryptocurrency" }],
     image: "/assets/work/thumb1.png",
     live: "",
-    github: "https://github.com/ismailbouaich/theApp",
+    github: "https://github.com/ismail-bouaichi/theApp",
   },
   {
     num: "03",
@@ -37,7 +37,7 @@ const projectsBase = [
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Real-time Updates" }, { name: "Maps Integration" }, { name: "Payment Gateway" }],
     image: "/assets/work/naqiago/main_pic.png",
     live: "https://play.google.com/store/apps/details?id=com.naqiago.app&hl=fr&pli=1",
-    github: "https://github.com/ismailbouaich/NQago",
+    github: "",
   },
   {
     num: "04",
@@ -46,7 +46,7 @@ const projectsBase = [
     stack: [{ name: "Html5" }, { name: "Css3" }, { name: "Javascript" }, { name: "Laravel" }, { name: "Bootstrap" }],
     image: "/assets/work/thumb1.png",
     live: "",
-    github: "https://github.com/ismailbouaich/location_voitures",
+    github: "https://github.com/ismail-bouaichi/location_voitures",
   },
   {
     num: "05",
@@ -55,7 +55,7 @@ const projectsBase = [
     stack: [{ name: "Laravel" }, { name: "LiveWire" }, { name: "Html5" }, { name: "Css3" }, { name: "ReactJs" }, { name: "Javascript" }, { name: "TailwindCss" }, { name: "Redux" }],
     image: "/assets/work/notch.png",
     live: "https://notch-tech.com",
-    github: "https://github.com/ismailbouaich/e-comRL",
+    github: "",
   },
   {
     num: "06",
@@ -88,6 +88,7 @@ const Work = () => {
       className="min-h-[80vh] flex flex-col justify-center py-12 xl:px-0"
     >
       <div className="container mx-auto">
+        <h1 className="sr-only">{t("headings.work")}</h1>
         <div className="flex flex-col xl:flex-row xl:gap-[30px]">
           <div className="w-full xl:w-[50%] xl:h-[460px] flex flex-col xl:justify-between order-2 xl:order-none">
             <div className="flex flex-col gap-[30px]">
@@ -95,10 +96,13 @@ const Work = () => {
                 {project.num}
               </div>
               <h2 className="text-[42px] font-bold leading-none text-accent group-hover:text-accent transition-all duration-500 capitalize">
+                {project.tittle}
+              </h2>
+              <p className="text-xl font-semibold text-accent capitalize">
                 {lang === "fr"
                   ? `${t("work.projectWord")} ${project.category}`
                   : `${project.category} ${t("work.projectWord")}`}
-              </h2>
+              </p>
 
               <p className="text-accent">{project.description}</p>
 
@@ -113,7 +117,7 @@ const Work = () => {
               <div className="border border-white/20"></div>
               <div className="flex items-center gap-4">
                 {project.live && (
-                <Link href={project.live} target="_blank" rel="noopener noreferrer">
+                <Link href={project.live} aria-label={`${project.tittle}: ${t("work.liveProject")}`} target="_blank" rel="noopener noreferrer">
                   <TooltipProvider delayDuration={100}>
                     <Tooltip>
                       <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
@@ -128,7 +132,7 @@ const Work = () => {
                 )}
 
                 {project.github && (
-                <Link href={project.github} target="_blank" rel="noopener noreferrer">
+                <Link href={project.github} aria-label={`${project.tittle}: ${t("work.githubRepo")}`} target="_blank" rel="noopener noreferrer">
                   <TooltipProvider delayDuration={100}>
                     <Tooltip>
                       <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
@@ -157,8 +161,18 @@ const Work = () => {
                   <div className="h-[460px] relative group flex justify-center items-center bg-pink-50/20">
                     <div className="absolute top-0 bottom-0 w-full h-full bg-black/10 z-10"></div>
                     <div className="relative w-full h-full">
-                      <Image src={p.image} fill alt="" className="object-cover" />
+                      <Image src={p.image} fill
+                        sizes="(min-width: 1200px) 570px, 100vw"
+                        alt={`${p.tittle}: ${p.stack.map((s) => s.name).join(", ")}`}
+                        className="object-cover"
+                      />
                     </div>
+                    {index !== projectIndex && (
+                      <div className="sr-only">
+                        <h2>{p.tittle}</h2>
+                        <p>{tr.work.projects[index].description}</p>
+                      </div>
+                    )}
                   </div>
                 </SwiperSlide>
               ))}

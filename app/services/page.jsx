@@ -7,15 +7,15 @@ import { BsArrowDownRight } from "react-icons/bs";
 import { useLanguage } from "@/context/LanguageContext";
 
 const servicesMeta = [
-  { num: "01", href: "#" },
-  { num: "02", href: "" },
-  { num: "03", href: "" },
-  { num: "04", href: "" },
+  { num: "01", href: "/contact" },
+  { num: "02", href: "/contact" },
+  { num: "03", href: "/contact" },
+  { num: "04", href: "/contact" },
 ];
 
 const Services = () => {
   const [activeService, setActiveService] = useState(null);
-  const { tr } = useLanguage();
+  const { t, tr } = useLanguage();
 
   const services = servicesMeta.map((meta, i) => ({
     ...meta,
@@ -25,6 +25,7 @@ const Services = () => {
   return (
     <section className="min-h-[80vh] flex flex-col justify-center py-12 xl:py-0">
       <div className="container mx-auto">
+        <h1 className="sr-only">{t("headings.services")}</h1>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {services.map((service, index) => {
             const isActive = activeService === index;
@@ -59,6 +60,14 @@ const Services = () => {
                   {service.num}
                 </div>
 
+                {/* Keeps the text in the page for search engines and screen readers */}
+                {!isActive && (
+                  <div className="z-10 mt-6 text-center">
+                    <h2 className="text-xl font-bold text-black">{service.title}</h2>
+                    <p className="sr-only">{service.description}</p>
+                  </div>
+                )}
+
                 <AnimatePresence>
                   {isActive && (
                     <motion.div
@@ -74,6 +83,7 @@ const Services = () => {
                         </h2>
                         <Link
                           href={service.href}
+                          aria-label={`${t("nav.hireMe")}: ${service.title}`}
                           className="w-[60px] h-[60px] rounded-full bg-white text-black flex justify-center items-center hover:bg-[#E6D2C0] transition-all duration-300 flex-shrink-0"
                         >
                           <BsArrowDownRight className="text-2xl" />

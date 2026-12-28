@@ -22,7 +22,7 @@ const MobileNav = () => {
 
   return (
     <Sheet>
-      <SheetTrigger className="flex justify-center items-center">
+      <SheetTrigger aria-label="Open menu" className="flex justify-center items-center">
         <CiMenuFries className="text-[32px] text-accent" />
       </SheetTrigger>
       <SheetContent className="flex flex-col">
@@ -30,7 +30,7 @@ const MobileNav = () => {
           <Link href="/">
             <Image
               src="/assets/Logo.png"
-              alt="Logo"
+              alt="Ismail Bouaichi, home"
               width={100}
               height={100}
               className="mx-auto"

@@ -30,6 +30,7 @@ const Home = () => {
                 wrapper="span"
                 speed={50}
                 repeat={Infinity}
+                preRenderFirstString
               />
             </span>
             <h1 className="h1 text-black/80">
