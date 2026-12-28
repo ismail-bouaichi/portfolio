@@ -27,7 +27,7 @@ const projectsBase = [
     category: "frontend",
     tittle: "Fast Bridge Digital",
     stack: [{ name: "Next.js" }, { name: "TypeScript" }, { name: "Motion" }, { name: "SEO" }, { name: "RTL Arabic" }],
-    image: "/assets/work/fast-bridge.png",
+    image: "/assets/work/fast-bridge-home.png",
     live: "https://fast-bridge-digital.vercel.app",
     github: "https://github.com/ismail-bouaichi/fast_bridge_website",
   },
@@ -36,7 +36,7 @@ const projectsBase = [
     category: "fullstack",
     tittle: "Bricollano",
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Next.js" }, { name: "Stripe" }, { name: "Cryptocurrency" }],
-    image: "/assets/work/bricollano.png",
+    image: "/assets/work/bricollano-app.png",
     live: "",
     github: "https://github.com/ismail-bouaichi/theApp",
   },
@@ -63,7 +63,7 @@ const projectsBase = [
     category: "fullstack",
     tittle: "E-commerce",
     stack: [{ name: "Laravel" }, { name: "LiveWire" }, { name: "Html5" }, { name: "Css3" }, { name: "ReactJs" }, { name: "Javascript" }, { name: "TailwindCss" }, { name: "Redux" }],
-    image: "/assets/work/notch.png",
+    image: "/assets/work/notch-home.png",
     live: "https://notch-tech.com",
     github: "",
   },
@@ -95,7 +95,7 @@ const Work = () => {
     <motion.section
       initial={{ opacity: 0 }}
       animate={{ opacity: 1, transition: { delay: 0.4, duration: 0.3, ease: "easeIn" } }}
-      className="min-h-[80vh] flex flex-col justify-center py-12 xl:px-0"
+      className="min-h-[80vh] flex flex-col justify-center xl:justify-start py-12 xl:px-0"
     >
       <div className="container mx-auto">
         <h1 className="sr-only">{t("headings.work")}</h1>
@@ -105,7 +105,7 @@ const Work = () => {
               <div className="text-8xl leading-none font-extrabold text-transparent text-outline">
                 {project.num}
               </div>
-              <h2 className="text-[42px] font-bold leading-none text-accent group-hover:text-accent transition-all duration-500 capitalize">
+              <h2 className="text-[32px] sm:text-[42px] font-bold leading-none text-accent group-hover:text-accent transition-all duration-500 capitalize">
                 {project.tittle}
               </h2>
               <p className="text-xl font-semibold text-accent capitalize">
@@ -163,19 +163,19 @@ const Work = () => {
             <Swiper
               spaceBetween={30}
               slidesPerView={1}
-              className="xl:h-[520px] mb-12 select-none"
+              className="!pb-[60px] xl:mb-12 select-none"
               rewind
               onSlideChange={handleSlideChange}
             >
               {projectsBase.map((p, index) => (
                 <SwiperSlide key={index} className="w-full">
-                  <div className="h-[300px] md:h-[460px] relative group flex justify-center items-center bg-[#f1f1f3] overflow-hidden">
+                  <div className="aspect-[3/2] relative overflow-hidden">
                     <div className="relative w-full h-full">
                       {p.image ? (
                       <Image src={p.image} draggable={false} fill
                         sizes="(min-width: 1200px) 570px, 100vw"
                         alt={`${p.tittle}: ${p.stack.map((s) => s.name).join(", ")}`}
-                        className="object-contain"
+                        className="object-cover"
                       />
                       ) : (
                         <div className="w-full h-full flex flex-col justify-center items-center gap-4 bg-[#232329] text-white">
@@ -195,7 +195,7 @@ const Work = () => {
               ))}
 
               <WorkSliderBtns
-                containerStyles="flex gap-2 absolute right-0 bottom-[calc(50%_-_22px)] xl:bottom-0 z-20 w-full justify-between xl:w-max xl:justify-none"
+                containerStyles="flex gap-2 absolute right-0 bottom-0 z-20"
                 btnStyles="bg-accent hover:bg-accent-hover text-primary text-[22px] w-[44px] h-[44px] flex justify-center items-center transition-all"
               />
             </Swiper>
