@@ -135,6 +135,10 @@ export const fr = {
       },
       {
         description:
+          "Site de Fast Bridge Digital, l'équipe de développement avec laquelle je travaille à Marrakech. Un site animé en français, anglais et arabe, avec affichage de droite à gauche et SEO intégré.",
+      },
+      {
+        description:
           "Une application marketplace complète qui met en relation des utilisateurs avec des professionnels vérifiés pour divers services à domicile. Du nettoyage à la plomberie, les utilisateurs peuvent découvrir des services, réserver des rendez-vous et effectuer des paiements sécurisés via plusieurs méthodes incluant la cryptomonnaie.",
       },
       {

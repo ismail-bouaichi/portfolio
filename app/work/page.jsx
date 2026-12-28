@@ -24,6 +24,15 @@ const projectsBase = [
   },
   {
     num: "02",
+    category: "frontend",
+    tittle: "Fast Bridge Digital",
+    stack: [{ name: "Next.js" }, { name: "TypeScript" }, { name: "Motion" }, { name: "SEO" }, { name: "RTL Arabic" }],
+    image: "/assets/work/fast-bridge.png",
+    live: "https://fast-bridge-digital.vercel.app",
+    github: "https://github.com/ismail-bouaichi/fast_bridge_website",
+  },
+  {
+    num: "03",
     category: "fullstack",
     tittle: "Bricollano",
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Next.js" }, { name: "Stripe" }, { name: "Cryptocurrency" }],
@@ -32,7 +41,7 @@ const projectsBase = [
     github: "https://github.com/ismail-bouaichi/theApp",
   },
   {
-    num: "03",
+    num: "04",
     category: "fullstack",
     tittle: "Naqiago",
     stack: [{ name: "React Native" }, { name: "Supabase" }, { name: "Real-time Updates" }, { name: "Maps Integration" }, { name: "Payment Gateway" }],
@@ -41,7 +50,7 @@ const projectsBase = [
     github: "",
   },
   {
-    num: "04",
+    num: "05",
     category: "fullstack",
     tittle: "Car Rental",
     stack: [{ name: "Html5" }, { name: "Css3" }, { name: "Javascript" }, { name: "Laravel" }, { name: "Bootstrap" }],
@@ -50,7 +59,7 @@ const projectsBase = [
     github: "https://github.com/ismail-bouaichi/location_voitures",
   },
   {
-    num: "05",
+    num: "06",
     category: "fullstack",
     tittle: "E-commerce",
     stack: [{ name: "Laravel" }, { name: "LiveWire" }, { name: "Html5" }, { name: "Css3" }, { name: "ReactJs" }, { name: "Javascript" }, { name: "TailwindCss" }, { name: "Redux" }],
@@ -59,7 +68,7 @@ const projectsBase = [
     github: "",
   },
   {
-    num: "06",
+    num: "07",
     category: "fullstack",
     tittle: "reliferesidences",
     stack: [{ name: "odoo" }, { name: "python" }, { name: "javascript" }, { name: "html5" }, { name: "css3" }],
